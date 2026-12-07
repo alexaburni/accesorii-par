@@ -1,0 +1,89 @@
+/* meniu hamburger pe ecran mic */
+nav{
+    --latime-buton:100%;
+    position:relative;
+}
+
+#hamburger{
+    display:block;
+    padding:0.5rem 1rem;
+    font-size:1.6rem;
+    cursor:pointer;
+    color:var(--cl-text-nav);
+}
+
+ul.meniu{
+    display:none;
+    flex-direction:column;
+    position:absolute;
+    width:100%;
+    z-index:10;
+}
+#ch-menu:checked+ul.meniu{
+    display:flex;
+}
+
+
+ul.meniu>li{
+    border-color:transparent;
+    background-color:var(--cl-nav); 
+    margin-bottom:0.25rem;
+}
+ul.meniu>li::before{
+    border-radius:0.8rem;
+    height:var(--inaltime-buton); 
+}
+ul.meniu>li{
+    height:auto; 
+}
+ul.meniu>li>div, ul.meniu>li>a{
+    height:var(--inaltime-buton);
+}
+
+ul.meniu>li>div span, ul.meniu>li>a span{
+    display:inline;
+}
+ul.meniu>li #acasa span{
+    display:none;
+}
+
+ul.meniu>li ul{
+    position:static;
+    display:none;
+    width:100%;
+    transform:none;
+    transition:none;
+}
+ul.meniu>li:hover>ul{
+    display:block;
+}
+ul.meniu>li ul li{
+    border-color:transparent;
+    background-color:var(--cl-submeniu);
+    text-align:center;
+    padding-left:0;
+}
+
+#ch-menu:checked+ul.meniu>li{
+    animation:sageata 0.6s linear 1 both;
+}
+ul.meniu>li ul li{
+    animation:sageata 0.6s linear 1 both;
+}
+
+
+#ch-menu:checked+ul.meniu>li:nth-child(2){ animation-delay:0.1s; }
+#ch-menu:checked+ul.meniu>li:nth-child(3){ animation-delay:0.2s; }
+#ch-menu:checked+ul.meniu>li:nth-child(4){ animation-delay:0.3s; }
+
+@keyframes sageata{
+    0%{
+        clip-path:polygon(0 0, 0 0, 0 50%, 0 100%, 0 100%);
+    }
+    60%{
+        clip-path:polygon(0 0, 80% 0, 100% 50%, 80% 100%, 0 100%);
+    }
+    100%{
+        clip-path:polygon(0 0, 100% 0, 100% 50%, 100% 100%, 0 100%);
+    }
+}

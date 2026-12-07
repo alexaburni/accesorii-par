@@ -1,0 +1,301 @@
+html{
+  
+    font-size:16px;
+    transition: font-size 0.5s linear;
+}
+
+
+body{
+    --cl-principala:#B58BD6;
+    --cl-fundal:#FAF5FF;
+    --cl-inchis:#5E3A82;
+    --cl-accent:#F2D98C;
+    --cl-border:#e5d4f2;
+    --cl-text:#2e1f3d;
+    --cl-tabel-par:#FBE3EA;
+    --cl-tabel-impar:#FFFFFF;
+    --cl-tabel-hover:#F0C4D2;
+    --cl-nav:var(--cl-principala);
+    --cl-submeniu:#F7DCE5;
+    --cl-hover:var(--cl-inchis);
+    --cl-highlight:#F7C6D6;
+    --cl-text-nav:#2e1f3d;
+    --cl-text-hover:#FFFFFF;
+    --body-padding:3rem;
+    --padding-intern:2%;
+}
+
+body{
+    margin:0;
+    padding-left:var(--body-padding);
+    padding-right:var(--body-padding);
+    background-color:var(--cl-fundal);
+    color:var(--cl-text);
+    font-family:'Quicksand', sans-serif;
+    min-width:330px;
+}
+
+h1{
+    font-family:'Pacifico', cursive;
+    font-size:3rem;
+    text-align:center;
+    margin:0.5rem 0;
+    color:var(--cl-inchis);
+}
+h1>span{
+    color:var(--cl-principala);
+}
+h2{
+    font-size:1.5rem;
+    margin-top:0;
+    color:var(--cl-inchis);
+}
+
+main{
+    border-left:1px solid var(--cl-border);
+    border-right:1px solid var(--cl-border);
+    background:white;
+}
+
+
+#grid-pagina{
+    display:grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-areas:
+        "z1 z1 z1 z1 z1 z1 z1 z1"
+        "z2 z2 z2 z2 z8 z8 z8 z8"
+        "z5 z5 z6 z6 z8 z8 z8 z8"
+        "z4 z4 z4 z3 z3 z3 z7 z7";
+    grid-gap:1rem;
+    padding:var(--padding-intern);
+}
+#grid-pagina>section{
+    min-width:0; 
+    border:2px solid var(--cl-border);
+    border-radius:1rem;
+    padding:1rem;
+    background-color:var(--cl-fundal);
+}
+#z1{ grid-area:z1; }
+#z2{ grid-area:z2; }
+#z3{ grid-area:z3; }
+#z4{ grid-area:z4; }
+#z5{ grid-area:z5; }
+#z6{ grid-area:z6; }
+#z7{ grid-area:z7; }
+#z8{ grid-area:z8; }
+
+/* zona 1: z-pattern */
+#z1{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    grid-gap:1rem;
+    align-items:center;
+}
+#z1 img{
+    max-height:16rem;
+    object-fit:cover;
+    width:100%;
+    border-radius:1rem;
+    display:block;
+}
+#z1 .z-sus-dreapta img{
+    animation: plutire 3s ease-in-out infinite alternate;
+}
+.subtitlu{
+    font-family:'Pacifico', cursive;
+    font-size:1.3rem;
+    color:var(--cl-principala);
+}
+.z-jos-dreapta{
+    text-align:right;
+}
+.buton{
+    display:inline-block;
+    padding:0.5rem 1rem;
+    background-color:var(--cl-inchis);
+    color:white;
+    border-radius:1rem;
+    text-decoration:none;
+    transition:all 0.5s linear;
+}
+.buton:hover{
+    background-color:var(--cl-accent);
+    color:var(--cl-text);
+}
+
+@keyframes plutire{
+    0%{ transform:translateY(0); }
+    100%{ transform:translateY(-0.5rem); }
+}
+
+/* ---------- tabel ---------- */
+.tabel-scroll{
+    overflow-x:auto;
+}
+#tab-preturi{
+    width:100%;
+    border-spacing:2px;
+    border-collapse:separate;
+    caption-side:bottom;
+    font-size:0.9rem;
+}
+#tab-preturi caption{
+    padding-top:0.5rem;
+    font-style:italic;
+}
+#tab-preturi th{
+    background-color:var(--cl-inchis);
+    color:white;
+    padding:0.4rem;
+}
+#tab-preturi td{
+    padding:0.4rem;
+    text-align:center;
+}
+#tab-preturi tbody tr{
+    transition:background-color 0.5s linear;
+}
+#tab-preturi tbody tr:nth-child(odd){
+    background-color:var(--cl-tabel-impar);
+}
+#tab-preturi tbody tr:nth-child(even){
+    background-color:var(--cl-tabel-par);
+}
+#tab-preturi tbody tr:hover{
+    background-color:var(--cl-tabel-hover);
+}
+
+/* ---------- zona 8 ---------- */
+.img-despre{
+    width:100%;
+    max-width:500px;
+    border-radius:1rem;
+}
+.container-iframe{
+    display:flex;
+    flex-direction:row;
+    width:100%;
+}
+iframe{
+    width:100%;
+    max-width:100%;
+    height:12rem;
+    border:2px solid var(--cl-principala);
+    box-sizing:border-box;
+    background:white;
+}
+
+/* taburile pentru iframe */
+.taburi-iframe{
+    display:flex;
+    flex-direction:column;
+    width:8rem;
+    flex-shrink:0;
+}
+.taburi-iframe a{
+    display:block;
+    width:6rem;
+    margin-bottom:0.3rem;
+    padding:0.4rem;
+    border:2px solid var(--cl-principala);
+    border-left:none;
+    border-top-left-radius:10px;
+    border-top-right-radius:10px;
+    background-image:linear-gradient(white, white 50%, var(--cl-border));
+    color:var(--cl-inchis);
+    text-align:center;
+    text-decoration:none;
+    font-weight:bold;
+    transition:all 0.5s linear;
+}
+.taburi-iframe a:hover{
+    background-image:none;
+    background-color:var(--cl-principala);
+    color:white;
+    width:8rem;
+}
+
+/* ---------- footer ---------- */
+footer{
+    background-color:var(--cl-inchis);
+    color:white;
+    padding:1rem var(--padding-intern);
+}
+footer a{
+    color:var(--cl-border);
+}
+#banner{
+    text-align:center;
+    border:4px inset var(--cl-border);
+    width:70%;
+    margin:0 auto 1rem auto;
+    box-sizing:border-box;
+}
+#watermark{
+    display:none;
+}
+
+/* ---------- link catre inceputul paginii ---------- */
+#link-top{
+    position:fixed;
+    bottom:1rem;
+    right:1rem;
+    width:3rem;
+    height:3rem;
+    opacity:0.5;
+    transition:opacity 0.5s linear;
+}
+#link-top:hover{
+    opacity:1;
+}
+#romb{
+    position:relative;
+    width:2.2rem;
+    height:2.2rem;
+    margin:0.4rem;
+    box-sizing:border-box;
+    border:2px solid var(--cl-inchis);
+    border-radius:0.7rem;
+    background-color:var(--cl-principala);
+    transform:rotate(45deg);
+    transition:background-color 0.5s linear;
+}
+#triunghi{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:0;
+    height:0;
+    border-top:0 solid transparent;
+    border-left:0.5rem solid transparent;
+    border-right:0.5rem solid transparent;
+    border-bottom:0.9rem solid var(--cl-inchis);
+    transform:translate(-50%,-50%) rotate(-45deg);
+    transition:border-bottom-color 0.5s linear;
+}
+#link-top:hover #romb{
+    background-color:var(--cl-inchis);
+}
+#link-top:hover #triunghi{
+    border-bottom-color:var(--cl-accent);
+}
+/* tooltip */
+#link-top::after{
+    content:attr(data-tooltip);
+    position:absolute;
+    right:0;
+    bottom:3.3rem;
+    padding:0.3rem 0.6rem;
+    background-color:var(--cl-inchis);
+    color:white;
+    font-size:0.8rem;
+    white-space:nowrap;
+    border-radius:0.4rem;
+    opacity:0;
+    transition:opacity 0.5s linear;
+    pointer-events:none;
+}
+#link-top:hover::after{
+    opacity:1;
+}

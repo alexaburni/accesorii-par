@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ro">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="author" content="Alexandra Neagu">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Accesorii Par - magazin online de accesorii pentru par: agrafe, elastice, cleme si bentite.">
+        <meta name="keywords" content="accesorii par, agrafe, elastice, cleme, bentite, magazin online">
+        <title>Accesorii Par</title>
+        <link rel="icon" type="image/png" href="./resurse/imagini/favicon/favicon-96x96.png" sizes="96x96" />
+        <link rel="shortcut icon" href="./resurse/imagini/favicon/favicon.ico" />
+
+        <link rel="stylesheet" href="./resurse/css/general.css" type="text/css" />
+        <link rel="stylesheet" href="./resurse/css/general1000.css" type="text/css" media="screen and (max-width:1000px)" />
+        <link rel="stylesheet" href="./resurse/css/general700.css" type="text/css" media="screen and (max-width:700px)" />
+        <link rel="stylesheet" href="./resurse/css/nav.css" type="text/css" />
+        <link rel="stylesheet" href="./resurse/css/nav1000.css" type="text/css" media="screen and (max-width:1000px)" />
+        <link rel="stylesheet" href="./resurse/css/nav700.css" type="text/css" media="screen and (max-width:700px)" />
+        <link rel="stylesheet" href="./resurse/css/print.css" type="text/css" media="print" />
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css" />
+    </head>
+    <body>
+
+    <header id="antet">
+        <nav>
+            <label id="hamburger" for="ch-menu"><i class="fa-solid fa-bars"></i></label>
+            <input type="checkbox" id="ch-menu"/>
+            <ul class="meniu">
+                <li>
+                    <div class="text-icon" id="acasa"><i class="fa-solid fa-house"></i> <span>Acasa</span></div>
+                    <ul>
+                        <li><a href="#z1">Prezentare</a></li>
+                        <li><a href="#z2">Preturi</a></li>
+                        <li><a href="#z3">Calendar</a></li>
+                        <li><a href="#z4">Anunturi</a></li>
+                        <li><a href="#z8">Despre noi</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <div class="text-icon"><i class="fa-solid fa-wand-magic-sparkles"></i> <span>Produse</span></div>
+                    <ul>
+                        <li><a href="agrafe.html">Agrafe</a></li>
+                        <li><a href="elastice.html">Elastice</a></li>
+                        <li><a href="cleme.html">Cleme</a></li>
+                    </ul>
+                </li>
+                <li><a href="despre.html"><i class="fa-solid fa-circle-info"></i> <span>Despre</span></a></li>
+                <li><a href="contact.html"><i class="fa-regular fa-envelope"></i> <span>Contact</span></a></li>
+            </ul>
+        </nav>
+        <h1 id="t">Accesorii <span>Par</span></h1>
+    </header>
+
+    <main>
+        <div id="grid-pagina">
+
+            <!-- zona 1: prezentare, z-pattern (stanga sus -> dreapta sus -> diagonala -> dreapta jos) -->
+            <section id="z1">
+                <div class="z-sus-stanga">
+                    <h2>Accesorii pentru orice coafura</h2>
+                    <p class="subtitlu">Agrafe, elastice, cleme</p>
+                </div>
+                <div class="z-sus-dreapta"><img src="resurse/imagini/poster-agrafe-colorate.jpg" alt="agrafe colorate"></div>
+                <div class="z-jos-stanga"><img src="resurse/imagini/poster-elastice-satin.jpg" alt="elastice din satin"></div>
+                <div class="z-jos-dreapta">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+                    <a href="produse.html" class="buton">Vezi produsele</a>
+                </div>
+            </section>
+
+            <!-- zona 2: tabel -->
+            <section id="z2">
+                <h2>Lista de preturi</h2>
+                <div class="tabel-scroll">
+                <table id="tab-preturi">
+                    <caption>Tabel 1: preturile accesoriilor</caption>
+                    <thead>
+                        <tr>
+                            <th>Categorie</th>
+                            <th>Produs</th>
+                            <th>Material</th>
+                            <th>Pret (lei)</th>
+                            <th>Stoc</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td rowspan="2">Agrafe</td>
+                            <td>Agrafa clasica</td>
+                            <td>Metal</td>
+                            <td>5</td>
+                            <td>da</td>
+                        </tr>
+                        <tr>
+                            <td>Agrafa cu perle</td>
+                            <td>Metal, perle</td>
+                            <td>12</td>
+                            <td>da</td>
+                        </tr>
+                        <tr>
+                            <td rowspan="2">Elastice</td>
+                            <td>Elastic satin</td>
+                            <td>Satin</td>
+                            <td>8</td>
+                            <td>da</td>
+                        </tr>
+                        <tr>
+                            <td>Elastic catifea</td>
+                            <td>Catifea</td>
+                            <td>10</td>
+                            <td>nu</td>
+                        </tr>
+                        <tr>
+                            <td>Cleme</td>
+                            <td>Clema mare</td>
+                            <td>Plastic</td>
+                            <td>15</td>
+                            <td>da</td>
+                        </tr>
+                        <tr>
+                            <td colspan="5">Livrare gratuita pentru comenzi peste 150 lei</td>
+                        </tr>
+                    </tbody>
+                </table>
+                </div>
+            </section>
+
+            <section id="z3">
+                <h2>Calendar</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </section>
+
+            <section id="z4">
+                <h2>Anunturi</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            </section>
+
+            <section id="z5">
+                <h2>Utilizatori online</h2>
+                <p>Lorem ipsum dolor sit amet.</p>
+            </section>
+
+            <section id="z6">
+                <h2>Statistici</h2>
+                <p>Lorem ipsum dolor sit amet.</p>
+            </section>
+
+            <section id="z7">
+                <h2>Server</h2>
+                <p>Lorem ipsum dolor sit amet.</p>
+            </section>
+
+            <!-- zona 8: despre + tutoriale in iframe -->
+            <section id="z8">
+                <h2>Despre noi</h2>
+                <img src="resurse/imagini/atelier-accesorii.jpg" alt="atelier" class="img-despre">
+                <p>Accesorii Par e un magazin online cu accesorii pentru par, facute in mare parte manual. Livram in toata tara.</p>
+                <h3>Tutoriale</h3>
+                <div class="container-iframe">
+                    <div class="taburi-iframe">
+                        <a href="https://www.youtube.com/embed/qtlhdIfojmc" target="ifr-video">Coc rapid</a>
+                        <a href="https://www.youtube.com/embed/qPpXFNc-8" target="ifr-video">Coada impletita</a>
+                        <a href="https://www.youtube.com/embed/en65EeFppPc" target="ifr-video">Agrafe in par</a>
+                    </div>
+                    <iframe name="ifr-video"
+                         src="https://www.youtube.com/embed/qtlhdIfojmc"
+                         title="tutoriale"
+                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                         allowfullscreen></iframe>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer id="subsol">
+        <a href="#" id="link-top" data-tooltip="Mergi la inceputul paginii"><div id="romb"><div id="triunghi"></div></div></a>
+        <p id="banner">Lorem ipsum dolor sit amet.</p>
+        <address>
+            Strada Accesoriilor, nr. 10, Bucuresti, Romania
+            E-mail: <a href="mailto:contact@accesoriipar.ro">contact@accesoriipar.ro</a>
+        </address>
+    </footer>
+
+    </body>
+</html>

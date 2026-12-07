@@ -1,0 +1,9 @@
+/* meniu pe ecran mediu: raman doar iconitele */
+nav{
+    --latime-buton:70px;
+    font-size:0.9rem;
+}
+
+ul.meniu>li>div span, ul.meniu>li>a span{
+    display:none;
+}

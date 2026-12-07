@@ -1,0 +1,97 @@
+/* stil pentru printare */
+@page :left{
+    margin-left:3cm;
+    margin-right:1cm;
+}
+@page :right{
+    margin-left:1cm;
+    margin-right:3cm;
+}
+
+body{
+    padding:0;
+    background:none;
+    color:black;
+    min-width:0;
+}
+
+a{
+    color:black;
+    text-decoration:none;
+}
+
+img, video, iframe, .container-iframe, #link-top, #hamburger{
+    display:none;
+}
+
+#grid-pagina{
+    display:block;
+}
+#grid-pagina>section{
+    border:none;
+    background:none;
+}
+
+header{
+    page-break-after:always;
+    break-after:page;
+}
+h1{
+    text-align:center;
+    font-size:30pt;
+}
+nav{
+    background:none;
+}
+ul.meniu{
+    display:block;
+}
+ul.meniu>li{
+    width:auto;
+    height:auto;
+    line-height:normal;
+    border:none;
+    text-align:left;
+    background:none;
+}
+ul.meniu>li::before{
+    display:none;
+}
+ul.meniu>li ul{
+    display:none;  
+}
+
+footer{
+    page-break-before:always;
+    break-before:page;
+    background:none;
+    color:black;
+}
+
+#banner{
+    position:absolute;
+    bottom:0;
+    left:15%;
+    width:70%;
+    margin:0;
+    border:4px inset black;
+    text-align:center;
+    box-sizing:border-box;
+}
+
+#watermark{
+    display:block;
+    position:fixed;
+    right:0;
+    bottom:0;
+    width:4cm;
+    height:1cm;
+    box-sizing:border-box;
+    border:3px solid black;
+    border-radius:0.3cm;
+    text-align:center;
+    font-weight:bold;
+    font-size:7pt;
+    line-height:1.2;
+    opacity:0.4;
+}
